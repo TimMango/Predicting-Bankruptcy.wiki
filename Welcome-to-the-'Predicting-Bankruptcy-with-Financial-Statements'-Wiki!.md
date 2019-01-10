@@ -19,13 +19,13 @@ The classification models used in this project are:
 The main technique used to validate the above 4 models is using Classification Accuracy through Confusion Matrix.  The first two models randomly split the dataset into 70% training data and 30% testing data.  The last two models train on the first four years of data and test on the 5th year of data.
 
 **Bayes Classifier:**
-Accuracy:0.9799
-Precision:0.9720
+Accuracy:0.9799|
+Precision:0.9720|
 Recall:0.7126
 
 **Random Forests:**
-Accuracy: 0.9827
-Precision: 0.9115
+Accuracy: 0.9827|
+Precision: 0.9115|
 Recall: 0.7671
 
 **Bayes Classifier (5th Year Test):**
@@ -34,8 +34,8 @@ Precision:0.9578
 Recall:0.8798
 
 **Random Forest (5th Year Test):**
-Accuracy:0.9780
-Precision:0.9920
+Accuracy:0.9780|
+Precision:0.9920|
 Recall:0.8065
 
 # Results
